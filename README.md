@@ -2,12 +2,11 @@
 <h1 align="center">ClutchFiles</h1>
 <p align="center">Make any file fit where it's going. A free, open source menu-bar app for Mac.</p>
 
-<p align="center">
-  <a href="docs/media/clutchfiles-demo.mp4"><img src="docs/media/demo.gif" width="760" alt="Dragging a photo, tapping Shift and dropping it on JPG in the wheel that opens"></a>
-</p>
-<p align="center"><a href="docs/media/clutchfiles-demo.mp4">Watch the full-quality video</a> (36 seconds, no sound)</p>
+https://github.com/user-attachments/assets/13eb5dde-2cad-4514-8fbf-65297d09740b
 
 Drag any file, tap a key, and a wheel opens around your pointer. Drop the file on what you want.
+
+<p align="center"><img src="docs/media/three-wheels.jpg" width="760" alt="The three wheels: Shift converts, Command edits or shrinks, Control sends"></p>
 
 | While dragging, tap | The wheel offers |
 |---|---|
