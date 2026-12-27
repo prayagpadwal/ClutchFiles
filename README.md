@@ -2,7 +2,7 @@
 <h1 align="center">ClutchFiles</h1>
 <p align="center">Make any file fit where it's going. A free, open source menu-bar app for Mac.</p>
 
-https://github.com/user-attachments/assets/13eb5dde-2cad-4514-8fbf-65297d09740b
+https://github.com/user-attachments/assets/e8c4a2d5-1b6e-4bbb-91e1-b9b21a61136a
 
 Drag any file, tap a key, and a wheel opens around your pointer. Drop the file on what you want.
 

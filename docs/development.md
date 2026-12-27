@@ -83,4 +83,5 @@ list every file as changed. Run `git config core.fileMode false` in that clone s
 `docs/media/` holds the demo video (60 fps) and a still from it. The README plays a copy uploaded
 through GitHub's editor, because GitHub only shows a player for uploaded videos: after changing the file, upload it again
 and update the link. The wheels in it are drawn by the app's own `WheelView`, and the
-Compress window and file sizes come from the real app code, run on generated sample pictures.
+Compress window and file sizes come from the real app code, run on generated sample pictures. The music and sound effects were
+synthesized for this video; no samples or recordings are used.
