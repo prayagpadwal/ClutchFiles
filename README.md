@@ -4,6 +4,8 @@
 
 https://github.com/user-attachments/assets/e8c4a2d5-1b6e-4bbb-91e1-b9b21a61136a
 
+<p align="center"><sub>🔊 GitHub starts videos muted. Click the speaker to hear it.</sub></p>
+
 Drag any file, tap a key, and a wheel opens around your pointer. Drop the file on what you want.
 
 <p align="center"><img src="docs/media/three-wheels.jpg" width="760" alt="The three wheels: Shift converts, Command edits or shrinks, Control sends"></p>
